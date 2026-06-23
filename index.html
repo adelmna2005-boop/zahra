@@ -1,0 +1,398 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Zahra Adel | Front-End Developer</title>
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="bg-blobs">
+      <span class="blob blob1"></span>
+      <span class="blob blob2"></span>
+      <span class="blob blob3"></span>
+    </div>
+
+    <nav class="navbar">
+      <div class="container nav-container">
+        <a href="#home" class="logo">DEV<span>PORTFOLIO</span></a>
+
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#services" class="nav-link">Services</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+
+        <div class="nav-actions">
+          <button
+            id="themeToggle"
+            class="theme-toggle"
+            aria-label="Toggle Theme"
+          >
+            <i class="fas fa-moon"></i>
+          </button>
+
+          <div class="menu-toggle" id="menuToggle">
+            <i class="fas fa-bars"></i>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="hero-subtitle reveal">Front-End Developer</p>
+
+          <h1 class="reveal">
+            Hi, I'm
+            <span class="highlight typing-name">Zahra Adel</span>
+          </h1>
+
+          <p class="hero-text reveal">
+            I build modern, responsive, and visually appealing websites using
+            clean code and creative UI design.
+          </p>
+
+          <div class="hero-btns reveal">
+            <a href="#projects" class="btn primary">View Projects</a>
+            <a href="#contact" class="btn secondary">Contact Me</a>
+            <a href="cv.pdf" class="btn outline" download>Download CV</a>
+          </div>
+        </div>
+
+        <div class="hero-image reveal floating">
+          <div class="image-wrapper glow-card">
+            <img
+              src="photo/WhatsApp Image 2026-06-23 at 4.11.22 PM.jpeg"
+              alt="Zahra Adel"
+              class="main-photo"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="about section-space">
+      <div class="container">
+        <h2 class="section-title reveal">About Me</h2>
+
+        <div class="about-grid">
+          <div class="about-text reveal glass-card">
+            <p>
+              I am a passionate Front-End Developer who enjoys turning ideas
+              into real, interactive, and user-friendly web experiences.
+            </p>
+            <p>
+              My goal is to create modern websites that are clean, responsive,
+              and easy to use while continuously improving my development
+              skills.
+            </p>
+          </div>
+
+          <div class="skills-grid reveal">
+            <span class="skill-tag"><i class="fab fa-html5"></i> HTML5</span>
+            <span class="skill-tag"><i class="fab fa-css3-alt"></i> CSS3</span>
+            <span class="skill-tag"><i class="fab fa-js"></i> JavaScript</span>
+            <span class="skill-tag"
+              ><i class="fab fa-bootstrap"></i> Bootstrap</span
+            >
+            <span class="skill-tag"
+              ><i class="fa-brands fa-python"></i> Python</span
+            >
+            <span class="skill-tag"><i class="fa-solid fa-code"></i> C++</span>
+            <span class="skill-tag"
+              ><i class="fa-brands fa-flutter"></i> Flutter</span
+            >
+            <span class="skill-tag"
+              ><i class="fas fa-mobile-alt"></i> Responsive</span
+            >
+            <span class="skill-tag"
+              ><i class="fas fa-layer-group"></i> Flex/Grid</span
+            >
+            <span class="skill-tag"><i class="fab fa-github"></i> GitHub</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="skills section-space">
+      <div class="container">
+        <h2 class="section-title reveal">Languages & Skills</h2>
+
+        <div class="skills-progress-grid">
+          <div class="skill-progress-card reveal tilt-card">
+            <div class="skill-head">
+              <div class="skill-left">
+                <i class="fa-solid fa-code"></i>
+                <span>C++</span>
+              </div>
+              <span class="percent">90%</span>
+            </div>
+            <div class="progress-bar">
+              <div class="progress-fill cpp"></div>
+            </div>
+          </div>
+
+          <div class="skill-progress-card reveal tilt-card">
+            <div class="skill-head">
+              <div class="skill-left">
+                <i class="fa-brands fa-python"></i>
+                <span>Python</span>
+              </div>
+              <span class="percent">65%</span>
+            </div>
+            <div class="progress-bar">
+              <div class="progress-fill python"></div>
+            </div>
+          </div>
+
+          <div class="skill-progress-card reveal tilt-card">
+            <div class="skill-head">
+              <div class="skill-left">
+                <i class="fa-brands fa-flutter"></i>
+                <span>Flutter</span>
+              </div>
+              <span class="percent">75%</span>
+            </div>
+            <div class="progress-bar">
+              <div class="progress-fill flutter"></div>
+            </div>
+          </div>
+
+          <div class="skill-progress-card reveal tilt-card">
+            <div class="skill-head">
+              <div class="skill-left">
+                <i class="fa-brands fa-html5"></i>
+                <span>HTML</span>
+              </div>
+              <span class="percent">100%</span>
+            </div>
+            <div class="progress-bar">
+              <div class="progress-fill html"></div>
+            </div>
+          </div>
+
+          <div class="skill-progress-card reveal tilt-card">
+            <div class="skill-head">
+              <div class="skill-left">
+                <i class="fa-brands fa-css3-alt"></i>
+                <span>CSS</span>
+              </div>
+              <span class="percent">90%</span>
+            </div>
+            <div class="progress-bar">
+              <div class="progress-fill css"></div>
+            </div>
+          </div>
+
+          <div class="skill-progress-card reveal tilt-card">
+            <div class="skill-head">
+              <div class="skill-left">
+                <i class="fa-brands fa-js"></i>
+                <span>JavaScript</span>
+              </div>
+              <span class="percent">80%</span>
+            </div>
+            <div class="progress-bar">
+              <div class="progress-fill js"></div>
+            </div>
+          </div>
+
+          <div class="skill-progress-card reveal tilt-card">
+            <div class="skill-head">
+              <div class="skill-left">
+                <i class="fa-brands fa-bootstrap"></i>
+                <span>Bootstrap</span>
+              </div>
+              <span class="percent">70%</span>
+            </div>
+            <div class="progress-bar">
+              <div class="progress-fill bootstrap"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="projects section-space">
+      <div class="container">
+        <h2 class="section-title reveal">My Projects</h2>
+
+        <div class="project-grid">
+          <div class="project-card reveal tilt-card">
+            <div class="project-img-container">
+              <img
+                src="photo/WhatsApp Image 2026-06-23 at 3.46.08 PM.jpeg"
+                class="project-img"
+                alt="Weather App"
+              />
+            </div>
+            <div class="project-info">
+              <h3>Weather App</h3>
+              <p>Introduction to AI Workshop</p>
+              <div class="project-links">
+                <a href="#" rel="noopener noreferrer">Live Demo</a>
+                <a href="#">GitHub</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="project-card reveal tilt-card">
+            <div class="project-img-container">
+              <img
+                src="photo/WhatsApp Image 2026-06-23 at 4.5.36 PM.jpeg"
+                class="project-img"
+                alt="Minimalist Design"
+              />
+            </div>
+            <div class="project-info">
+              <h3>Minimalist Brand Identity</h3>
+              <p>Digital Graphic Design & Vector Art</p>
+              <div class="project-links">
+                <a href="#" rel="noopener noreferrer">Live Demo</a>
+                <a href="#">GitHub</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="project-card reveal tilt-card">
+            <div class="project-img-container">
+              <img
+                src="photo/WhatsApp Image 2026-06-23 at 4.51.2 PM.jpeg"
+                class="project-img"
+                alt="Event Poster Design"
+              />
+            </div>
+            <div class="project-info">
+              <h3>Blawan Event Poster</h3>
+              <p>Creative UI Design & Layout Presentation</p>
+              <div class="project-links">
+                <a href="#" rel="noopener noreferrer">Live Demo</a>
+                <a href="#">GitHub</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="project-card reveal tilt-card">
+            <div class="project-img-container">
+              <img
+                src="photo/WhatsApp Image 2026-06-23 at 4.51.3 PM.jpeg"
+                class="project-img"
+                alt="Corporate Consultation Interface"
+              />
+            </div>
+            <div class="project-info">
+              <h3>Corporate Meeting Platform</h3>
+              <p>Responsive Workspace UI Concept</p>
+              <div class="project-links">
+                <a href="#" rel="noopener noreferrer">Live Demo</a>
+                <a href="#">GitHub</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="project-card reveal tilt-card">
+            <div class="project-img-container">
+              <img
+                src="photo/WhatsApp Image 2026-06-23 at 4.51.23 PM.jpeg"
+                class="project-img"
+                alt="Never Give Up Typography"
+              />
+            </div>
+            <div class="project-info">
+              <h3>Motivation Typography Design</h3>
+              <p>Creative Typography & Visual UI Elements</p>
+              <div class="project-links">
+                <a href="#" rel="noopener noreferrer">Live Demo</a>
+                <a href="#">GitHub</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="services section-space">
+      <div class="container">
+        <h2 class="section-title reveal">What I Do</h2>
+
+        <div class="services-grid">
+          <div class="service-item reveal tilt-card">
+            <i class="fas fa-laptop-code"></i>
+            <h3>Front-end Development</h3>
+            <p>
+              Building responsive and scalable websites using modern front-end
+              technologies.
+            </p>
+          </div>
+
+          <div class="service-item reveal tilt-card">
+            <i class="fas fa-palette"></i>
+            <h3>UI/UX Design</h3>
+            <p>
+              Creating user-friendly interfaces with modern design principles
+              and clean layouts.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact section-space">
+      <div class="container">
+        <h2 class="section-title reveal">Contact Me</h2>
+
+        <div class="contact-wrapper">
+          <form id="contact-form" class="reveal glass-card">
+            <input type="text" placeholder="Your Name" required />
+            <input type="email" placeholder="Your Email" required />
+            <textarea placeholder="Your Message" rows="5" required></textarea>
+            <button type="submit" class="btn primary">Send Message</button>
+          </form>
+
+          <div class="social-links reveal">
+            <a
+              href="https://github.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><i class="fab fa-github"></i
+            ></a>
+            <a
+              href="https://linkedin.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><i class="fab fa-linkedin"></i
+            ></a>
+            <a
+              href="https://facebook.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><i class="fab fa-facebook"></i
+            ></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <p>&copy; 2026 Zahra Adel. All rights reserved.</p>
+    </footer>
+
+    <script src="main.js"></script>
+  </body>
+</html>
